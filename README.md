@@ -3,7 +3,7 @@
 [![Crates.io](https://img.shields.io/crates/v/ps-parser.svg)](https://crates.io/crates/ps-parser)
 [![Crates.io](https://img.shields.io/crates/d/ps-parser.svg)](https://crates.io/crates/ps-parser)
 [![Docs.rs](https://docs.rs/ps-parser/badge.svg)](https://docs.rs/ps-parser)
-[![License](https://img.shields.io/crates/l/ps-parser.svg)](LICENSE)
+[![License](https://img.shields.io/crates/l/cs-parser.svg)](LICENSE_MIT)
 
 A CSharp parser written in Rust.
 Parse, evaluate and deobfuscate CSharp scripts with idiomatic Rust types.
@@ -72,4 +72,4 @@ Output:
 ## License
 
 Licensed under MIT or Apache-2.0, at your option.
-See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE) for details.
+See [LICENSE_MIT](LICENSE_MIT) and [LICENSE-APACHE](LICENSE-APACHE) for details.
